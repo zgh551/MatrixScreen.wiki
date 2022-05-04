@@ -1,7 +1,4 @@
 # 1. Create Project Step
-
-***
-
 ## 1.1. Create project
 `$ idf.py create-project MatricScreen`
 
@@ -17,10 +14,9 @@ this project include component as follow:
 * display
 1. ws2812b rgb led
 
-# 2. Build Project
-
 ***
 
+# 2. Build Project
 ## 2.1.  Set the Target Chip
 `$ idf.py set-target esp32`
 
