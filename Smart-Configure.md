@@ -22,3 +22,7 @@
 |  2  | 514 |
 |  3  | 513 |
 |  4  | 512 |
+
+- 8ms send one udp data package;
+- continued send 2s;
+
