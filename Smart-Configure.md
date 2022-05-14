@@ -26,3 +26,16 @@
 - 8ms send one udp data package;
 - continued send 2s;
 
+## Datum Code
+
+| Index | Name | Byte | Remark |
+| --- | --- | -- | -- |
+|  1  | Data Total Lenght  | 1 | 5(fixed lenght) + 4(lenght of IP address ) + `M`(lenght of password) + `N`(lenght of ssid)
+|  2  | Password Lenght  | 1 | the bytes of password[`M`] |
+|  3  | SSID CRC  | 1 | CRC-8/MAXIM x8+x5+x4+1|
+|  4  | BSSID CRC | 1 | CRC-8/MAXIM x8+x5+x4+1|
+|  5  | Total XOR | 1 | |
+|  6  | IP Address | 4 | |
+|  7  | Password | `M` | |
+|  8  | SSID | `N` | |
+|  9  | BSSID | 6 | |
