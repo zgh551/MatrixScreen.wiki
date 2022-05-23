@@ -25,3 +25,6 @@ this project include component as follow:
 
 ## 2.3.  Build Project
 ` $ idf.py build`
+
+## 2.4. Flash binary
+`$ idf.py -p PORT [-b BAUD] flash`
